@@ -1,0 +1,298 @@
+{
+  "generated": "2026-12-13",
+  "repo": "Ali-kahnamoye/hermes-skills-autonomous-ai-agents",
+  "skill_count": 10,
+  "total_files": 347,
+  "total_bytes": 2351944,
+  "categories": {
+    "autonomous-ai-agents": 10
+  },
+  "skills": [
+    {
+      "name": "antigravity",
+      "description": "Drive Google Antigravity agents and produce video with it.",
+      "category": "autonomous-ai-agents",
+      "path": "skills/autonomous-ai-agents/antigravity",
+      "skill_md": "skills/autonomous-ai-agents/antigravity/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "Antigravity",
+        "Google",
+        "Gemini",
+        "Agent",
+        "Video",
+        "Kling",
+        "invideo",
+        "MCP",
+        "CLI"
+      ],
+      "files": 5,
+      "bytes": 44966,
+      "dirs": [
+        "references",
+        "scripts",
+        "templates"
+      ]
+    },
+    {
+      "name": "best-self-agent-clone",
+      "description": "Use only when user names it. Builds best-self agent team.",
+      "category": "autonomous-ai-agents",
+      "path": "skills/autonomous-ai-agents/best-self-agent-clone",
+      "skill_md": "skills/autonomous-ai-agents/best-self-agent-clone/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent (for the user)",
+      "license": "MIT",
+      "tags": [
+        "best-self",
+        "clone",
+        "autonomy",
+        "agent-team",
+        "orchestration",
+        "decision-making",
+        "no-check-in",
+        "delegate_task",
+        "cron"
+      ],
+      "files": 3,
+      "bytes": 11055,
+      "dirs": [
+        "references",
+        "templates"
+      ]
+    },
+    {
+      "name": "claude-code",
+      "description": "Delegate coding to Claude Code CLI (features, PRs).",
+      "category": "autonomous-ai-agents",
+      "path": "skills/autonomous-ai-agents/claude-code",
+      "skill_md": "skills/autonomous-ai-agents/claude-code/SKILL.md",
+      "version": "2.2.1",
+      "author": "Hermes Agent + Teknium",
+      "license": "MIT",
+      "tags": [
+        "Coding-Agent",
+        "Claude",
+        "Anthropic",
+        "Code-Review",
+        "Refactoring",
+        "PTY",
+        "Automation"
+      ],
+      "files": 2,
+      "bytes": 40536,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "codex",
+      "description": "Delegate coding to OpenAI Codex CLI (features, PRs).",
+      "category": "autonomous-ai-agents",
+      "path": "skills/autonomous-ai-agents/codex",
+      "skill_md": "skills/autonomous-ai-agents/codex/SKILL.md",
+      "version": "1.0.1",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "Coding-Agent",
+        "Codex",
+        "OpenAI",
+        "Code-Review",
+        "Refactoring"
+      ],
+      "files": 1,
+      "bytes": 5852,
+      "dirs": []
+    },
+    {
+      "name": "computer-use",
+      "description": "Drive the desktop background-first; escalate on signal.",
+      "category": "autonomous-ai-agents",
+      "path": "skills/autonomous-ai-agents/computer-use",
+      "skill_md": "skills/autonomous-ai-agents/computer-use/SKILL.md",
+      "version": "2.1.0",
+      "author": "Francesco Bonacci (f-trycua), Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "computer-use",
+        "desktop",
+        "automation",
+        "gui",
+        "cross-platform"
+      ],
+      "files": 1,
+      "bytes": 19362,
+      "dirs": []
+    },
+    {
+      "name": "hermes-agent",
+      "description": "Use, configure, theme, extend, and orchestrate Hermes Agent.",
+      "category": "autonomous-ai-agents",
+      "path": "skills/autonomous-ai-agents/hermes-agent",
+      "skill_md": "skills/autonomous-ai-agents/hermes-agent/SKILL.md",
+      "version": "3.3.0",
+      "author": "Hermes Agent + Teknium",
+      "license": "MIT",
+      "tags": [
+        "hermes",
+        "setup",
+        "configuration",
+        "multi-agent",
+        "spawning",
+        "cli",
+        "gateway",
+        "bots",
+        "bot-mode",
+        "features",
+        "themes",
+        "skins",
+        "desktop-plugins",
+        "tui-widgets",
+        "petdex",
+        "development"
+      ],
+      "files": 24,
+      "bytes": 156139,
+      "dirs": [
+        "references",
+        "templates"
+      ]
+    },
+    {
+      "name": "opencode",
+      "description": "Delegate coding to OpenCode CLI (features, PR review).",
+      "category": "autonomous-ai-agents",
+      "path": "skills/autonomous-ai-agents/opencode",
+      "skill_md": "skills/autonomous-ai-agents/opencode/SKILL.md",
+      "version": "1.2.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "Coding-Agent",
+        "OpenCode",
+        "Autonomous",
+        "Refactoring",
+        "Code-Review"
+      ],
+      "files": 1,
+      "bytes": 7297,
+      "dirs": []
+    },
+    {
+      "name": "openhands",
+      "description": "Delegate coding to OpenHands CLI (model-agnostic, LiteLLM).",
+      "category": "autonomous-ai-agents",
+      "path": "skills/autonomous-ai-agents/openhands",
+      "skill_md": "skills/autonomous-ai-agents/openhands/SKILL.md",
+      "version": "0.1.0",
+      "author": "Tim Koepsel (xzessmedia), Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "Coding-Agent",
+        "OpenHands",
+        "Model-Agnostic",
+        "LiteLLM"
+      ],
+      "files": 1,
+      "bytes": 8319,
+      "dirs": []
+    },
+    {
+      "name": "openjarvis-stack",
+      "description": "Use when installing, running, or fixing OpenJarvis locally.",
+      "category": "autonomous-ai-agents",
+      "path": "skills/autonomous-ai-agents/openjarvis-stack",
+      "skill_md": "skills/autonomous-ai-agents/openjarvis-stack/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "openjarvis",
+        "local-ai",
+        "self-hosted",
+        "ollama",
+        "windows"
+      ],
+      "files": 3,
+      "bytes": 15938,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "ruflo",
+      "description": "Use when a task needs Ruflo swarm/memory coordination.",
+      "category": "autonomous-ai-agents",
+      "path": "skills/autonomous-ai-agents/ruflo",
+      "skill_md": "skills/autonomous-ai-agents/ruflo/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "orchestration",
+        "multi-agent",
+        "swarm",
+        "memory",
+        "routing",
+        "ledger",
+        "ruflo",
+        "claude-flow"
+      ],
+      "files": 306,
+      "bytes": 2042480,
+      "dirs": [
+        "references",
+        "ruflo-adr",
+        "ruflo-agent",
+        "ruflo-agentdb",
+        "ruflo-agntcy",
+        "ruflo-ai-team",
+        "ruflo-aidefence",
+        "ruflo-autopilot",
+        "ruflo-bbs-federation",
+        "ruflo-browser",
+        "ruflo-business-pods",
+        "ruflo-console",
+        "ruflo-core",
+        "ruflo-cost-tracker",
+        "ruflo-daa",
+        "ruflo-ddd",
+        "ruflo-deepseek-harness",
+        "ruflo-docs",
+        "ruflo-federation",
+        "ruflo-goals",
+        "ruflo-graph-intelligence",
+        "ruflo-intelligence",
+        "ruflo-iot-cognitum",
+        "ruflo-jujutsu",
+        "ruflo-knowledge-graph",
+        "ruflo-loop-workers",
+        "ruflo-market-data",
+        "ruflo-metaharness",
+        "ruflo-migrations",
+        "ruflo-music",
+        "ruflo-neural-trader",
+        "ruflo-observability",
+        "ruflo-plugin-creator",
+        "ruflo-rag-memory",
+        "ruflo-ruos",
+        "ruflo-rure",
+        "ruflo-ruvector",
+        "ruflo-ruvllm",
+        "ruflo-rvf",
+        "ruflo-security-audit",
+        "ruflo-sparc",
+        "ruflo-swarm",
+        "ruflo-testgen",
+        "ruflo-workflows",
+        "scripts",
+        "upstream-agents",
+        "upstream-skills",
+        "upstream-workflows"
+      ]
+    }
+  ]
+}
